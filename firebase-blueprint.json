@@ -1,0 +1,70 @@
+{
+  "collections": {
+    "users": {
+      "fields": {
+        "uid": "string",
+        "email": "string",
+        "username": "string",
+        "displayName": "string",
+        "photoUrl": "string",
+        "friends": "array",
+        "streak": "number",
+        "createdAt": "string",
+        "settings": "map"
+      }
+    },
+    "friendRequests": {
+      "fields": {
+        "id": "string",
+        "senderId": "string",
+        "senderUsername": "string",
+        "senderDisplayName": "string",
+        "senderPhoto": "string",
+        "receiverId": "string",
+        "receiverUsername": "string",
+        "receiverDisplayName": "string",
+        "receiverPhoto": "string",
+        "status": "string",
+        "timestamp": "timestamp"
+      }
+    },
+    "posts": {
+      "fields": {
+        "uid": "string",
+        "username": "string",
+        "displayName": "string",
+        "userPhoto": "string",
+        "imageUrl": "string",
+        "timestamp": "timestamp",
+        "createdAtStr": "string",
+        "expiresAt": "string",
+        "viewedBy": "array",
+        "reactions": "map"
+      }
+    },
+    "messages": {
+      "fields": {
+        "conversationId": "string",
+        "senderId": "string",
+        "receiverId": "string",
+        "text": "string",
+        "photoRef": "map",
+        "timestamp": "timestamp",
+        "read": "boolean"
+      }
+    },
+    "calls": {
+      "fields": {
+        "id": "string",
+        "callerId": "string",
+        "callerName": "string",
+        "callerPhoto": "string",
+        "calleeId": "string",
+        "status": "string",
+        "createdAt": "timestamp",
+        "offer": "map",
+        "answer": "map"
+      }
+    }
+  }
+}

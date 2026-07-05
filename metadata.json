@@ -1,0 +1,11 @@
+{
+  "name": "ZixiVibe",
+  "description": "Red social efímera para grupos de amigos cercanos con retos de fotos diarias, chat de respuesta privada y análisis inteligente con Zixi AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
